@@ -1,0 +1,7 @@
+node_modules/
+package-lock.json
+assets/*.png
+reports/
+.progress/
+*.log
+.env

@@ -1,0 +1,34 @@
+{
+  "description": "Curated public sources for fundamental / earnings analysis. The agent visits these pages (via the browser-automation Playwright engine) to extract real figures.",
+  "primary": {
+    "key_statistics": "https://finance.yahoo.com/quote/{TICKER}/key-statistics/",
+    "financials": "https://finance.yahoo.com/quote/{TICKER}/financials/",
+    "analysis": "https://finance.yahoo.com/quote/{TICKER}/analysis/"
+  },
+  "secondary": {
+    "stockanalysis_overview": "https://stockanalysis.com/stocks/{TICKER}/",
+    "stockanalysis_statistics": "https://stockanalysis.com/stocks/{TICKER}/statistics/",
+    "stockanalysis_financials": "https://stockanalysis.com/stocks/{TICKER}/financials/",
+    "macrotrends_revenue": "https://www.macrotrends.net/stocks/charts/{TICKER}/x/revenue",
+    "sec_edgar": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={TICKER}&type=10-Q&dateb=&owner=include&count=10"
+  },
+  "ohlc_chart_api": "https://query1.finance.yahoo.com/v8/finance/chart/{TICKER}?range={RANGE}&interval=1d",
+  "default_peers": {
+    "NVDA": ["NVDA", "AMD", "AVGO", "INTC"],
+    "AAPL": ["AAPL", "MSFT", "GOOGL", "AMZN"],
+    "GOOGL": ["GOOGL", "MSFT", "META", "AMZN", "AAPL"],
+    "GOOG": ["GOOG", "MSFT", "META", "AMZN", "AAPL"],
+    "TSLA": ["TSLA", "F", "GM", "RIVN"]
+  },
+  "metrics_of_interest": [
+    "Market Cap",
+    "Revenue (ttm)",
+    "Quarterly Revenue Growth (yoy)",
+    "Diluted EPS (ttm)",
+    "Quarterly Earnings Growth (yoy)",
+    "Profit Margin",
+    "Return on Equity (ttm)",
+    "Trailing P/E",
+    "Forward P/E"
+  ]
+}
